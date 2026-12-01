@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VidKeep: Social Clip Manager</title>
+  <style>
+    :root {
+      --bg: #0b0d17;
+      --surface: #131627;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.16);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7fb;
+        --surface: #ffffff;
+        --border: rgba(15, 23, 42, 0.1);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #4f46e5;
+        --accent-soft: rgba(99, 102, 241, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p><strong>VidKeep: Social Clip Manager</strong> (<code>com.vidkeep.app</code>) &bull; Effective Date: December 1, 2026</p>
+    </header>
+
+    <div class="card">
+      <span class="badge">Local-First Privacy</span>
+      <h2>1. Overview</h2>
+      <p>
+        <strong>VidKeep: Social Clip Manager</strong> ("VidKeep", "we", "our") is an offline-first
+        personal media management and clip organization utility for Android. We designed VidKeep so
+        your saved videos, photos, and status clips remain strictly on your device. We do not require
+        account sign-up, and we never sell or rent your personal data.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. Local-First Storage ("My Vault" &amp; Android MediaStore)</h2>
+      <ul>
+        <li>
+          <strong>My Vault:</strong> Media files you save are stored locally inside the app's private
+          scoped storage directory on your device for offline playback, organization, and sharing.
+        </li>
+        <li>
+          <strong>Android Public Gallery (MediaStore):</strong> When you save a clip, VidKeep also
+          exports a copy to your device's standard gallery folders (<code>Movies/VidKeep</code> for
+          videos and <code>Pictures/VidKeep</code> for images) using Android's official
+          <code>MediaStore</code> API without requiring broad storage permissions.
+        </li>
+        <li>
+          <strong>Full Local Control:</strong> You can view, share, delete individual clips, or clear
+          temporary cache at any time from within the app. Uninstalling VidKeep removes its private
+          app data.
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Android Scoped Storage &amp; Status Saver (SAF)</h2>
+      <p>
+        VidKeep's optional Status Saver feature uses Android's official
+        <strong>Storage Access Framework (SAF)</strong> (<code>ACTION_OPEN_DOCUMENT_TREE</code>).
+        VidKeep only reads media from the specific WhatsApp or WhatsApp Business
+        <code>.Statuses</code> folder that you explicitly approve through Android's system folder
+        picker. We never request <code>MANAGE_EXTERNAL_STORAGE</code> (All Files Access), never scan
+        unrelated device directories, and never upload your status files to any server.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. Transient URL Resolution &amp; Backend Processing</h2>
+      <p>
+        When you paste a public clip link and tap <em>Save to My Vault</em>, VidKeep transmits only
+        that submitted URL over encrypted HTTPS (TLS) to our secure cloud backend solely to resolve
+        downloadable media metadata or stream the requested media file back to your device.
+      </p>
+      <ul>
+        <li>Processing is strictly transient; we do not maintain a user history or profile of your links.</li>
+        <li>We do <strong>not</strong> ask for, collect, or store any social media accounts, login credentials, cookies, or passwords.</li>
+        <li>Clipboard content is read <strong>only</strong> when you explicitly tap the <em>Paste</em> button.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>5. Permissions We Request</h2>
+      <ul>
+        <li><strong>Internet Access:</strong> Required to resolve submitted public links and download media files to your device.</li>
+        <li><strong>Scoped Media Permissions (<code>READ_MEDIA_VIDEO</code> / <code>READ_MEDIA_IMAGES</code>):</strong> Used only to display and manage local media you choose to work with on Android 13+.</li>
+        <li><strong>User-Selected Folder URI (SAF):</strong> Granted only if you choose to enable Status Saver for WhatsApp / WA Business statuses.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>6. Copyright &amp; Acceptable Use Responsibility</h2>
+      <p>
+        VidKeep is a personal media organization tool. By using VidKeep, you agree to save, store,
+        and share <strong>only content that you own or have explicit permission from the copyright
+        holder to download</strong>. You are solely responsible for complying with applicable
+        copyright laws and the Terms of Service of any third-party platform. Policy-restricted video
+        streaming platforms are intentionally blocked within the application.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        VidKeep is not directed to children under the age of 13, and we do not knowingly collect
+        personal information from children.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>8. Changes &amp; Contact Us</h2>
+      <p>
+        We may update this Privacy Policy periodically. Any updates will be published on this page
+        with a revised effective date. If you have questions or privacy requests, please contact our
+        developer team at:
+      </p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:support@vidkeep.app">support@vidkeep.app</a><br />
+        <strong>App Package:</strong> <code>com.vidkeep.app</code>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 VidKeep: Social Clip Manager. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
